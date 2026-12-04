@@ -25,7 +25,7 @@ class App extends Component {
       <>
         <MyHeaders searchInput={this.updateSearchQuery} />
         <MyHero />
-        <Container as="main">
+        <Container fluid as="main">
           {searchQuery ? (
             <MyGallery
               key={`search-${searchQuery}`}
