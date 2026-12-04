@@ -9,66 +9,65 @@ const currentYear = new Date().getFullYear();
 const MyFooter = () => {
     return (
         <Container fluid
-        as='footer'
-        className="bg-dark">
+            as='footer'>
             <Container className="text-muted">
-            <Row >
-            <Col sm={12} className="d-flex gap-2 ms-2 mb-2">
-                <a href="#facebook" className="text-white fs-5" aria-label="Facebook">
-                        <FaFacebook />
-                    </a>
-                <a href="#facebook" className="text-white fs-5" aria-label="Facebook">
-                        <FaInstagram />
-                    </a>
-                <a href="#" className="text-white fs-5" aria-label="Facebook">
-                        <FaTwitter />
-                    </a>
-                <a href="#facebook" className="text-white fs-5" aria-label="Facebook">
-                        <FaYoutube />
-                    </a>
-            </Col>
-            </Row>
-            <Row className="justify-content-center justify-content-around">
-                <Col sm={12} md={3}>
-                <ul className="list-unstyled">
-                    <li><a href="#" className="text-decoration-none link-light">Audio and Subtitles</a></li>
-            <li><a href="#" className="text-decoration-none link-light">Media Center</a></li>
-            <li><a href="#" className="text-decoration-none link-light">Privacy</a></li>
-            <li><a href="#" className="text-decoration-none link-light">Contact us</a></li>
-                </ul>
-                </Col>
-                <Col sm={12} md={3}>
-                 <ul className="list-unstyled">
-                    <li><a href="#" className="text-decoration-none link-light">Audio Description</a></li>
-            <li><a href="#" className="text-decoration-none link-light">Investor Relations</a></li>
-            <li><a href="#" className="text-decoration-none link-light">Legal Notices</a></li>
-                </ul>
-                </Col>
-                <Col sm={12} md={3}>
-                 <ul className="list-unstyled">
-                    <li><a href="#" className="text-decoration-none link-light">Help Center</a></li>
-            <li><a href="#" className="text-decoration-none link-light">Jobs</a></li>
-            <li><a href="#" className="text-decoration-none link-light">Cookie Preferences</a></li>
-                </ul>
-                </Col>
-                <Col sm={12} md={2}>
-                 <ul className="list-unstyled">
-                    <li><a href="#" className="text-decoration-none link-light">Gift Cards</a></li>
-            <li><a href="#" className="text-decoration-none link-light">Terms of Use</a></li>
-            <li><a href="#" className="text-decoration-none link-light">Corporate Information</a></li>
-                </ul>
-                </Col>
-            </Row>
-            <Row className="mb-2">
-                <Col xs={12}>
-                <button className="btn border-light text-light">Service Code</button>
-                </Col>
-            </Row>
-            <Row>
-                <Col xs={12}>
-                <p>© 1997 - {currentYear} Netflix, inc</p>
-                </Col>
-            </Row>
+                <Row >
+                    <Col sm={12} className="d-flex gap-2 ms-2 mb-2">
+                        <a href="#" className="text-secondary fs-5" aria-label="Facebook">
+                            <FaFacebook />
+                        </a>
+                        <a href="#" className="text-secondary fs-5" aria-label="Facebook">
+                            <FaInstagram />
+                        </a>
+                        <a href="#" className="text-secondary fs-5" aria-label="Facebook">
+                            <FaTwitter />
+                        </a>
+                        <a href="#" className="text-secondary fs-5" aria-label="Facebook">
+                            <FaYoutube />
+                        </a>
+                    </Col>
+                </Row>
+                <Row className="justify-content-center justify-content-around">
+                    <Col sm={12} md={3}>
+                        <ul className="list-unstyled">
+                            <li><a href="#" className="text-decoration-none text-secondary">Audio and Subtitles</a></li>
+                            <li><a href="#" className="text-decoration-none text-secondary">Media Center</a></li>
+                            <li><a href="#" className="text-decoration-none text-secondary">Privacy</a></li>
+                            <li><a href="#" className="text-decoration-none text-secondary">Contact us</a></li>
+                        </ul>
+                    </Col>
+                    <Col sm={12} md={3}>
+                        <ul className="list-unstyled">
+                            <li><a href="#" className="text-decoration-none text-secondary">Audio Description</a></li>
+                            <li><a href="#" className="text-decoration-none text-secondary">Investor Relations</a></li>
+                            <li><a href="#" className="text-decoration-none text-secondary">Legal Notices</a></li>
+                        </ul>
+                    </Col>
+                    <Col sm={12} md={3}>
+                        <ul className="list-unstyled">
+                            <li><a href="#" className="text-decoration-none text-secondary">Help Center</a></li>
+                            <li><a href="#" className="text-decoration-none text-secondary">Jobs</a></li>
+                            <li><a href="#" className="text-decoration-none text-secondary">Cookie Preferences</a></li>
+                        </ul>
+                    </Col>
+                    <Col sm={12} md={2}>
+                        <ul className="list-unstyled">
+                            <li><a href="#" className="text-decoration-none text-secondary">Gift Cards</a></li>
+                            <li><a href="#" className="text-decoration-none text-secondary">Terms of Use</a></li>
+                            <li><a href="#" className="text-decoration-none text-secondary">Corporate Information</a></li>
+                        </ul>
+                    </Col>
+                </Row>
+                <Row className="mb-2">
+                    <Col xs={12}>
+                        <button className="btn rounded-0 border-secondary text-secondary">Service Code</button>
+                    </Col>
+                </Row>
+                <Row>
+                    <Col xs={12}>
+                        <p className="text-secondary">© 1997 - {currentYear} Netflix, inc</p>
+                    </Col>
+                </Row>
             </Container>
         </Container>
     )

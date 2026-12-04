@@ -2,6 +2,7 @@ import { Component } from "react";
 import { Alert, Col, Container, Row, Spinner } from "react-bootstrap";
 import { fetchOmdb } from "../FetchApi/OMDb";
 import MyCard from "./MyCard";
+import MyAlert from "./MyAlert";
 
 class MyGallery extends Component {
   state = {
@@ -58,7 +59,7 @@ const visibleMovies =
           </div>
         )}
 
-        {error && <Alert variant="warning">{error}</Alert>}
+        <MyAlert text={error} variant="warning" />
 
         {!isLoading && !error && (
           <Row xs={2} sm={3} md={4} lg={6} className="g-3">

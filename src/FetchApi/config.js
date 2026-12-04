@@ -4,8 +4,8 @@ export const OMDB_API_KEY = import.meta.env.VITE_API_KEY;
 export const COMMENTS_URL =
   "https://striveschool-api.herokuapp.com/api/comments/";
 
-export const TOKEN = import.meta.env.VITE_API_TOKEN;
+export const COMMENTS_TOKEN = import.meta.env.VITE_API_TOKEN;
 
 export const authHeaders = () => ({
-    Authorization: `Bearer ${TOKEN}`,                                                                  
+    Authorization: `Bearer ${COMMENTS_TOKEN}`,                                                                  
 });

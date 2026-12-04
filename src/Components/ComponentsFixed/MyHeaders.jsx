@@ -14,16 +14,16 @@ class MyHeaders extends Component {
           <Col xs="auto">
             <MyNav />
           </Col>
-          <Col
-            xs="auto"
-            className="d-flex justify-content-end align-items-center gap-1"
+          <Col 
+            xs="12" md="auto"
+            className="d-flex justify-content-start justify-content-md-end align-items-center gap-1 pb-3"
           >
             <SearchBar searchInput={this.props.searchInput} />
-            <span className="mb-0 ms-2">
+            <span className="mb-0 ms-2 icon">
               <strong>KIDS</strong>
             </span>
-            <IoMdNotifications className="fs-4" />
-            <FaUser className="fs-5" />
+            <IoMdNotifications className="fs-4 icon" />
+            <FaUser className="fs-6 icon" />
           </Col>
         </Row>
       </Container>
