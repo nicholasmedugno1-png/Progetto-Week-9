@@ -8,7 +8,7 @@ function MyNav() {
                     <Navbar.Brand href="#home" className="py-0 me-0">
                         <img
                             className="w-100"
-                            src="/img/Netflix-Logo.png"
+                            src={`${import.meta.env.BASE_URL}img/Netflix-Logo.png`}
                             alt="Netflix"
                             onClick={(e) => {
                                 e.preventDefault();
